@@ -1,4 +1,4 @@
-I am a Ph.D. student in Ecology and Conservation Biology at Texas A&M University. I study tipping points in tidal wetlands. When a marsh loses vegetation after a storm, can we tell whether it will recover? I use satellite records and machine learning to test how early we can spot signs of lasting decline.
+I am a Ph.D. student in Ecology and Conservation Biology at Texas A&M University.
 
 - Map: [TIDE, tipping points of U.S. tidal wetlands](https://tidal-tipping.com)
 - Data: [U.S. tidal wetland time series, labels and analysis code](https://doi.org/10.5281/zenodo.24173555)
